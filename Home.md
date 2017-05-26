@@ -6,7 +6,7 @@ Planned release features:
 - Finnish translations fixed
 
 ### Second release [#31](https://github.com/City-of-Vantaa-SmartLab/kontti-demo/pull/31)
-- Resource Configuration selection for reservations
+- Resource Configurations
 - Public Time for reservations
 
 ### Third release
