@@ -7,9 +7,9 @@ As of "Second release" the pictures have to be added manually to uploads/arrange
 
 ### Description
 Resource configurations contain 4 database entries that have to be defined.
-name
-description
-furniturelist
-price
+-name
+-description
+-furniturelist
+-price
 
 furniturelist will create an unordered ul-list based on linebreaks, this is usually shown whenever resource configurations are displayed.
