@@ -10,4 +10,6 @@ Planned release features:
 - Public Time for reservations
 
 ### Third release
-- A more defined accessory feature
+- Menu orders
+- Reservers' selection on the new features added to emails sent
+- Display of resource configurations on reservation's page for resource admin
