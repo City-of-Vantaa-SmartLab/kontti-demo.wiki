@@ -13,3 +13,8 @@ Planned release features:
 - Menu orders
 - Reservers' selection on the new features added to emails sent
 - Display of resource configurations on reservation's page for resource admin
+- "Room for other presenter" option hard coded for reservations
+
+### Fourth release (Release unknown)
+- Adding a "secondary reservation" for reservations with "room for other presenter" enabled
+- Bugfixes #40, #42, #44
