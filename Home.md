@@ -9,7 +9,7 @@ Planned release features:
 - Resource Configurations
 - Public Time for reservations
 
-### Third release [#41](https://github.com/City-of-Vantaa-SmartLab/kontti-demo/pull/41)
+### Third release [Initial #41](https://github.com/City-of-Vantaa-SmartLab/kontti-demo/pull/41) [Hotfix #45](https://github.com/City-of-Vantaa-SmartLab/kontti-demo/pull/45)
 - Menu orders
 - Reservers' selection on the new features added to emails sent
 - Display of resource configurations on reservation's page for resource admin
