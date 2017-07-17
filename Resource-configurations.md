@@ -14,3 +14,15 @@ Resource configurations contain 4 database entries that have to be defined.
 * price
 
 furniturelist will create an unordered ul-list based on linebreaks, this is usually shown whenever resource configurations are displayed.
+
+### Files
+Saved/edited for Database:
+\Pages\Reservation\ExistingReservationPage.php
+\Pages\Reservation\NewReservationPage.php
+
+Shown:
+tpl\dashboard.tpl
+tpl\Reservation\view.tpl
+tpl\Reservation\create.tpl
+tpl\manage_resource_confs.tpl
+tpl\Admin\Resources.tpl
