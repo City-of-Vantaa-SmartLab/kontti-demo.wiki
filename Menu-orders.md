@@ -15,5 +15,5 @@ To change the target emails change the value of $to variable in these functions.
 
 To change the sender email that appears to the receiver, change the $headers variable's contents.
 
-##files
+## Files
 
