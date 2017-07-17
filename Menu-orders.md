@@ -11,6 +11,7 @@ mailToCatering($status,$foodInfo,$count,$FoodSplitFirst,$FoodSplitSecond,$id,$da
 mailToCateringDeleted($seriesid,$id)
 
 To change the target emails change the value of $to variable in these functions.
+
 	$to      = "";
 
 To change the sender email that appears to the receiver, change the $headers variable's contents.
