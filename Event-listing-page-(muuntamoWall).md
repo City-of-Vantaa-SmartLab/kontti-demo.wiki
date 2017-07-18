@@ -28,5 +28,5 @@ Null (not set) shows the gui.
 * muuntamoWallConfig.php
 * \Pages\mod\functions.php
 
-muuntamoWall.php contains the logic and output.
+muuntamoWall.php contains the logic and output.  
 muuntamoWallConfig.php contains the texts used in muuntamoWall.php.
