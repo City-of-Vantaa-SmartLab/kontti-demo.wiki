@@ -20,6 +20,9 @@ Saved/edited for Database:
 * \Pages\Reservation\ExistingReservationPage.php
 * \Pages\Reservation\NewReservationPage.php
 
+Functions, db queries:
+* \Pages\mod\resource_conf_queries.php
+
 Shown:
 * tpl\dashboard.tpl
 * tpl\Reservation\view.tpl
