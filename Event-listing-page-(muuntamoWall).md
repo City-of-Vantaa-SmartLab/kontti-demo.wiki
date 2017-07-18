@@ -21,3 +21,12 @@ Variable that modifies the page. Used values are null,1,2.
 Null (not set) shows the gui.  
 1 doesn't print the gui.  
 2 shows events as JSON data, leaving out events that do not have a date (establishment free to use, establishment closed).  
+
+## Files
+* muuntamoWall.php
+* muuntamoWallpink.css
+* muuntamoWallConfig.php
+* \Pages\mod\functions.php
+
+muuntamoWall.php contains the logic and output.
+muuntamoWallConfig.php contains the texts used in muuntamoWall.php.
