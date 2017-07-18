@@ -7,10 +7,12 @@ It uses the following gets:
 * nogui
 
 ### startdate
+Format YYYY-MM-DD
 Where the db query starts.
 If the date is invalid, it starts from today's date.
 
 ### enddate
+Format YYYY-MM-DD
 Where the db query ends.
 If the date is invalid, it will be the same as startdate
 
