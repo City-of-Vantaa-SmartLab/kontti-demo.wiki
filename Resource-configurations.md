@@ -24,27 +24,27 @@ Functions, db queries:
 * \Pages\mod\resource_conf_queries.php
 
 Shown:
-* tpl\dashboard.tpl
+* tpl\dashboard.tpl  
 First thing the user sees when logging in, contains a listing of all the resource configurations.
-* tpl\Reservation\view.tpl
+* tpl\Reservation\view.tpl  
 Shows the selected resource configuration for a reservation, only visible for resource admins.
-* tpl\Reservation\create.tpl
+* tpl\Reservation\create.tpl  
 Selection form and resource configuration information shown to a user.
-* tpl\Admin\Resources\manage_resource_confs.tpl
+* tpl\Admin\Resources\manage_resource_confs.tpl  
 Admin view for editing resource configurations.
-* tpl\Admin\Resources\manage_resources.tpl
+* tpl\Admin\Resources\manage_resources.tpl  
 Resources page contains the gui for adding and removing a link between a resource and a resource configuration.
 
 Save/edit/remove for Database by admin:
-* add_resourceconf.php
+* add_resourceconf.php  
 Logic for adding a new resource configuration
-* add_resourceconflink.php
+* add_resourceconflink.php  
 Logic for adding a link between resource and a resource configuration
-* remove_resourceconf.php
+* remove_resourceconf.php  
 Logic for removing a resource configuration.
-* remove_resourceconflink.php
+* remove_resourceconflink.php  
 Logic for removing a link between a resource and a resource configuration.
-* update_resourceconf.php
+* update_resourceconf.php  
 Logic for updating a resource configuration.
 
 
