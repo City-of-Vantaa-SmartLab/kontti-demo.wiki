@@ -1,5 +1,5 @@
 ## muuntamoWall
-This feature lists events by the given dates. The gui as of #45 allows only to change the startdate and nogui. Enddate is not designed for end user as of #45.
+This feature lists events by the given dates. The gui as of #48 allows only to change the startdate and nogui. Enddate is not designed for end user as of #48.
 
 It uses the following gets:
 * startdate
